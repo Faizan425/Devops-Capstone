@@ -128,7 +128,7 @@ Question-2
      
      2.docker ps -a
 
-    Re-start and stop container:
+   Re-start and stop container:
 
    ![restart and stop](screenshots/image-19.png)
 
@@ -146,5 +146,40 @@ Question-2
      5. docker restart web-test
 
      6. docker rm web-test
+
+ Question - 3:
+
+   3.1 Pulling images
+
+   ![pulling docker images](screenshots/image-20.png)
+
+   3.2 Comparing image sizes
+
+   ![image size python](screenshots/image-21.png)
+
+   3.3 Viewing image digest
+
+   ![image digest](screenshots/image-22.png)
+
+   3.4 Pulling image by digest
+
+   ![pulling image by image digest](screenshots/image-23.png)
+    
+   Commands:
+     1. docker pull python:3.12-slim
+
+     2. docker pull nginx:alpine
+     
+     3. docker pull python:3.12
+
+     4. docker images
+
+     5. docker images python
+
+     6.DIGEST=$(docker image inspect --format='{{index .RepoDigests 0}}' python:3.12-slim)
+
+     7. docker pull "$DIGEST"
+
+
 
     
