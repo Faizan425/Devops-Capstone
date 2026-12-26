@@ -491,3 +491,71 @@ Question-2
      19. kubectl rollout status deployment/hello-app
 
      20. kubectl rollout history deployment/hello-app
+
+
+ Question - 10
+
+  10.1 Creating PVC
+
+  ![pvc](screenshots/image-66.png)
+
+  ![pvc creation](screenshots/image-67.png)
+
+  10.2 config map
+   
+   ![config map](screenshots/image-68.png)
+
+   ![creating config map](screenshots/image-69.png)
+
+  10.3 scaling deployment
+
+   ![creating](screenshots/image-70.png)
+
+  10.4 updating deployment 
+
+   ![deployment](screenshots/image-71.png)
+
+  10.5 Applying updates
+
+   ![updates](screenshots/image-72.png)
+
+  10.6  test storage
+
+   ![storage](screenshots/image-73.png)
+
+  10.7 Deleting pod to test storage
+
+   ![persistence](screenshots/image-74.png)
+  
+  10.8 config map
+
+   ![config map](screenshots/image-75.png)
+
+   Commands:  
+     1. nano
+
+     2. kubectl apply -f configmap.yaml
+
+     3. kubectl scale deployment hello-app --replicas=1
+
+     4. kubectl rollout status deployment/hello-app
+
+     5. kubectl apply -f deployment.yaml
+ 
+     6. kubectl rollout status deployment/hello-app
+
+     7. kubectl get pods
+
+     8. kubectl get pv,pvc
+
+     9. kubectl get configmap
+
+     10. kubectl exec deployment/hello-app -- python -c "import urllib.request; print(urllib.request.urlopen('http://localhost:5000').read().decode())"
+
+     11. kubectl delete pod pod_name
+
+     12. kubectl rollout status deployment/hello-app
+
+     13. kubectl exec deployment/hello-app -- cat /config/message.txt
+
+
