@@ -282,6 +282,52 @@ Question-2
 
      10. echo "Updated content from host" > bind-demo.txt
 
+ Question - 6
+
+  6.1 Create custom network 
+
+   ![custom network](screenshots/image-40.png)
+
+  6.2 Running 2 containers on the same network
+
+  ![multiple containers on one network](screenshots/image-41.png)
+
+  6.3 Communication between container
+
+   ![communication](screenshots/image-42.png)
+
+  6.4 Inspect network and ip addresses 
+
+   ![container ip](screenshots/image-43.png)
+
+  6.5 Using default bridge network
+
+   ![bridge network and error](screenshots/image-44.png)
+
+   
+ 
+    Commands:
+
+     1. docker network create --driver bridge hello-net
+
+     2. docker network ls
+
+     3. docker run -d --name web1 --network hello-net hello-app:v2
+
+     4. docker run -d --name web2 --network hello-net hello-app:v2
+
+     5. docker ps
+
+     6. docker exec web2 python -c "import urllib.request; print(urllib.request.urlopen('http://web1:5000').read().decode())"
+
+     7. docker network inspect hello-net
+
+     8. docker stop web1 , web2 ; docker rm web1 , web2
+
+     9. docker run -d --name web1 --network bridge hello-app:v2
+
+     10. docker run -d --name web2 --network bridge hello-app:v2
+
 
 
 
