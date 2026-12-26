@@ -599,3 +599,49 @@ Question-2
      5. docker ps
 
      6. curl http://localhost:5002
+
+ Question - 12
+  
+  12.1 - adding python3-venv 
+
+   ![downloads](screenshots/image-84.png)
+
+   ![jenkins](screenshots/image-85.png)
+
+   12.2 creating test
+
+   ![test app](screenshots/image-86.png)
+
+   12.3 Jenkinsfile
+
+   ![jenkinsfile](screenshots/image-87.png)
+
+   12.4 adding Jenkinsfile
+
+   ![adding files](screenshots/image-88.png)
+
+   12.5 Jenkins job 
+
+   ![UI](screenshots/image-89.png)
+
+   ![UI](screenshots/image-90.png)
+
+   12.6 Building
+
+   ![build](screenshots/image-91.png)
+
+   ![build](screenshots/image-92.png)
+
+   ![build](screenshots/image-93.png)
+
+   ![build](screenshots/image-94.png)
+
+   12.7 Rebuilding
+
+   ![re-build](screenshots/image-95.png)
+
+   ![re-build](screenshots/image-96.png)
+
+   ![re-build](screenshots/image-97.png)
+
+   ![result](screenshots/image-98.png)
