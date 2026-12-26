@@ -130,7 +130,7 @@ Question-2
 
     Re-start and stop container:
 
-    ![restart and stop](screenshots/image-19.png)
+   ![restart and stop](screenshots/image-19.png)
 
 
     Commands:
