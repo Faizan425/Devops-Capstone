@@ -559,3 +559,43 @@ Question-2
      13. kubectl exec deployment/hello-app -- cat /config/message.txt
 
 
+ Question - 11
+
+  11.1 Creating inventory
+
+   ![ini file](screenshots/image-76.png)
+
+   ![ping](screenshots/image-77.png)
+
+  11.2 creating deploy.yml
+
+   ![deploy](screenshots/image-78.png)
+  
+  ![check](screenshots/image-79.png)
+
+  11.3 Playbook run
+
+   ![run](screenshots/image-80.png)
+
+   ![results](screenshots/image-81.png)
+
+  11.4 running again
+
+   ![result](screenshots/image-82.png)
+
+   11.5 Verification
+
+   ![result](screenshots/image-83.png)
+
+    Commands
+     1. nano
+
+     2. ansible all -i inventory.ini -m ping
+
+     3. ansible-playbook -i inventory.ini deploy.yml --syntax-check
+
+     4. ansible-playbook -i inventory.ini deploy.yml
+
+     5. docker ps
+
+     6. curl http://localhost:5002
