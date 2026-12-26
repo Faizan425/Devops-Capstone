@@ -181,5 +181,66 @@ Question-2
      7. docker pull "$DIGEST"
 
 
+ Question - 4:
+
+  4.1 Dockerfile
+    
+  ![dockerfile](screenshots/image-26.png)
+
+  4.2 dockerignore file
+
+  ![dockerignore](screenshots/image-25.png)
+
+  4.3 Building docker image
+
+   ![building image](screenshots/image-24.png)
+
+   ![image](screenshots/image-27.png)
+
+  4.4 Running and testing
+
+   ![testing image](screenshots/image-28.png)
+
+   ![non-root user](screenshots/image-29.png)
+
+   ![rmoving](screenshots/image-30.png)
+
+  4.5 Modifying code and building 
+    ![modified](screenshots/image-31.png)
+
+   ![built](screenshots/image-32.png)
+
+  4.6 Testing modified image
+    ![testing](screenshots/image-33.png)
+
+  4.7 Pushing image to docker hub 
+    ![pushing image](screenshots/image-34.png)
+
+   ![docker hub](screenshots/image-35.png)
+
+    docker hub link: https://hub.docker.com/r/faizan256/hello-app?uuid=2747E7B2-73CE-4493-924A-B0C49FD7B40E
+
+   Commands:
+     1. docker build --progress=plain -t hello-app:v1 .
+
+     2. docker images hello-app
+
+     3. docker run -d --name hello-v1 -p 5000:5000 hello-app:v1
+     
+     4.docker stop hello-v1
+     
+     5.docker rm hello-v1
+
+     6. docker build --progress=plain -t hello-app:v2 .
+
+     7. docker run -d --name hello-v2 -p 5000:5000 hello-app:v2
+
+     8. docker login
+
+     9. docker tag hello-app:v2 faizan256/hello-app:v2
+
+     10. docker push faizan256/hello-app:v2
+
+
 
     
