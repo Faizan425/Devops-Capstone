@@ -328,7 +328,90 @@ Question-2
 
      10. docker run -d --name web2 --network bridge hello-app:v2
 
+ Question 7
 
+ 7.1 .env file
 
+   ![env file](screenshots/image-45.png)
+ 
+ 7.2 Docker compose file
+
+  ![compose file](screenshots/image-46.png)
+
+  7.3 start compose
+   ![config](screenshots/image-47.png)
+
+   ![compose build](screenshots/image-48.png)
+
+ 7.4 status logs
+
+ ![logs](screenshots/image-49.png)
+
+ 7.5 Testing services
+
+  ![testing](screenshots/image-50.png)
+
+  7.6 Clean-up
+
+   ![clean-up](screenshots/image-51.png)
+
+   Commands
+
+     1. nano .env
+
+     2. nano docker-compose.yml
+
+     3. docker compose config
+
+     4. docker compose up -d --build
+
+     5. docker compose ps
+
+     6. docker compose logs --tail=20
+
+     7. curl http://localhost:5000;5003
+
+     8. docker compose down
+
+     9. docker volume ls
+
+ Question - 8
+
+   8.1 starting minikube and kubernetes
+
+   ![start](screenshots/image-52.png)
+
+   8.2 Cluster info
+
+   ![cluster info](screenshots/image-53.png)
+
+   8.3 namespace
+
+   ![namespace](screenshots/image-54.png)
+
+   8.4 Loading image
+
+   ![image](screenshots/image-55.png)
+
+    Commands
+      1. minikube start --driver=docker
+
+      2. minikube status
+
+      3. kubectl cluster-info
+
+      4. kubectl get nodes
+
+      5. kubectl get pods -n kube-system
+
+      6. kubectl create namespace capstone
+
+      7. kubectl get namespaces
+
+      8. kubectl config set-context --current --namespace=capstone
+
+      9. minikube image load hello-app:v2
+
+      10. minikube image ls | grep hello-app
 
     
