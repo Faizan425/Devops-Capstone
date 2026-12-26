@@ -414,4 +414,80 @@ Question-2
 
       10. minikube image ls | grep hello-app
 
+ Question - 9
+
+ 9.1 Creating Deployments 
+   
+   ![deployments](screenshots/image-56.png)
+
+ 9.2 Creating services
+
+  ![services](screenshots/image-57.png)
+ 
+ 9.3 Deploying application
+
+  ![deploying application](screenshots/image-58.png)
     
+ 9.4 Accessing application
+  ![application access](screenshots/image-59.png)
+
+ 9.5 Scaling replica sets
+
+  ![replica set](screenshots/image-60.png)
+
+ 9.6 self-healing
+  ![healing](screenshots/image-61.png)
+
+  ![rollout](screenshots/image-62.png)
+
+ 9.7 rolling update 
+
+  ![rolling update](screenshots/image-63.png)
+
+  ![replica set](screenshots/image-64.png)
+
+ 9.8 rolling-back the deployment
+
+   ![undo](screenshots/image-65.png)
+
+    Commands
+
+     1. nano 
+
+     2. kubectl apply -f deployment.yaml
+
+     3. kubectl apply -f service.yaml
+
+     4. kubectl rollout status deployment/hello-app
+
+     5. kubectl get deployments
+
+     6. kubectl get pods
+
+     7. kubectl get services
+
+     8. minikube service hello-app -n capstone --url
+
+     9. kubectl scale deployment hello-app --replicas=4
+
+     10. kubectl rollout status deployment/hello-app
+
+     11. kubectl get pods
+
+     12 kubectl delete pod <name>
+
+     13. minikube image load hello-app:v3
+
+     14. kubectl set image deployment/hello-app hello-app=hello-app:v3
+
+     15. kubectl rollout status deployment/hello-app
+
+     16. kubectl rollout history deployment/hello-app
+
+     17. kubectl get pods
+
+     18. kubectl rollout undo deployment/hello-app
+
+     19. kubectl rollout status deployment/hello-app
+
+     20. kubectl rollout history deployment/hello-app
