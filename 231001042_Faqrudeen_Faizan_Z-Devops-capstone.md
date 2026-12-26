@@ -241,6 +241,48 @@ Question-2
 
      10. docker push faizan256/hello-app:v2
 
+ Question- 5
+
+   5.1 Volume inspection
+
+   ![volumes](screenshots/image-36.png)
+
+   5.2 Running application with volume
+
+   ![running with volume](screenshots/image-37.png)
+
+   5.3 Data persistence
+
+   ![data persistence](screenshots/image-38.png)
+
+   5.4 Demo of bind mount
+
+   ![bind mount demo](screenshots/image-39.png)
+
+
+
+   Commands:
+     1. docker volume create hello-data
+
+     2. docker volume ls
+
+     3. docker volume inspect hello-data
+
+     4. docker run -d --name hello-volume  -p 5000:5000  -v hello-data:/data  hello-app:v2
+
+     5. docker stop hello-volume
+
+     6. docker rm hello-volume
+
+     7. echo "Original content" > bind-demo.txt
+
+     8. docker run -d --name bind-test  -v "$PWD:/project" python:3.12-slim sleep infinity
+
+     9. docker exec bind-test cat /project/bind-demo.txt
+
+     10. echo "Updated content from host" > bind-demo.txt
+
+
 
 
     
