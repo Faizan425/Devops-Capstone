@@ -5,6 +5,10 @@ GitHub link - https://github.com/Faizan425/Devops-Capstone
 Project set up 
 ![project setup](screenshots/image.png)
 
+Final project structure
+
+![project-structure](screenshots/image-99.png)
+
 Commands:
 
  1.git branch -m main
@@ -147,6 +151,15 @@ Question-2
 
      6. docker rm web-test
 
+    Explanations:
+     Difference between docker image and container
+
+     image:
+      Used to create containers, it is a read only template file 
+     
+     Containers :
+      It is a running instance of an image , used to execute / deploy applications
+
  Question - 3:
 
    3.1 Pulling images
@@ -179,6 +192,15 @@ Question-2
      6.DIGEST=$(docker image inspect --format='{{index .RepoDigests 0}}' python:3.12-slim)
 
      7. docker pull "$DIGEST"
+
+   Explanation:
+    Difference Between python:3.12 and python:3.12-slim
+
+     Slim image contains fewer additional packages making it easier to pull and run 
+
+    Latest tag
+
+     The latest tag can point to different image versions over time. This may introduce unexpected changes and cause unexpected version incompatibilities
 
 
  Question - 4:
@@ -282,6 +304,17 @@ Question-2
 
      10. echo "Updated content from host" > bind-demo.txt
 
+  Explanation:
+    Named volumes vs Bind mounts
+
+     Named volumes:
+      
+      Named volumes are maintained by docker and identified using volume name and more portable
+    
+    Bind mounts:
+
+     Managed using the host filesystem , they are less portable as they depend on the host filesystem
+
  Question - 6
 
   6.1 Create custom network 
@@ -327,6 +360,11 @@ Question-2
      9. docker run -d --name web1 --network bridge hello-app:v2
 
      10. docker run -d --name web2 --network bridge hello-app:v2
+
+    Explanation
+     Name resolution failure in bridge network:
+      Bridge network doesn't provide automatic DNS resolution so name resolution fails,
+      user defined networks provide DNS resolution.
 
  Question 7
 
@@ -414,6 +452,18 @@ Question-2
 
       10. minikube image ls | grep hello-app
 
+    Explanation:
+     
+     Kubernetes and minikube
+
+     API server: receives and processes API requests
+
+     etcd: Distributed key-value store
+
+     Scheduler: Assigning node for pods
+
+     Kubelet: Ensure container in nodes are running properly
+
  Question - 9
 
  9.1 Creating Deployments 
@@ -492,6 +542,10 @@ Question-2
 
      20. kubectl rollout history deployment/hello-app
 
+    
+  Note:
+   Health probes increase visit counts since they send HTTP requests to the specified endpoint for health check
+
 
  Question - 10
 
@@ -557,6 +611,15 @@ Question-2
      12. kubectl rollout status deployment/hello-app
 
      13. kubectl exec deployment/hello-app -- cat /config/message.txt
+
+
+  Explanation:
+   
+   EmptyDir vs PVC
+    
+    emptyDir: provides temporary storage
+
+    PVC: Provides access to persistent storage
 
 
  Question - 11
